@@ -1,0 +1,7 @@
+SETUP:
+1. Create
+    - create an env 
+    -  python -m venv bankrupt-prediction
+
+2. Activate the env
+    - using venv\Scripts\activate command activate the env
